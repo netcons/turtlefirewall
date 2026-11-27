@@ -1,5 +1,8 @@
 # ChangeLog
 
+## v.2.9 (dev)
+- Feature : Rework nDPI fingerprint implementation.
+
 ## v.2.8 (09-10-2026)
 - Bug : Fix rule save dpi category selection.
 - Bug : Fix more variable declarations.
@@ -16,7 +19,6 @@
 - Feature : Add service control button.
 - Feature : Rework nDPI clevel rule apply.
 - Feature : Extend nDPI support for Conntrack Events.
-- Feature : Rework nDPI fingerprint implementation.
 - Theme : Rework item reference.
 - Services : Add udp port 4500 to ipsec service.
 
