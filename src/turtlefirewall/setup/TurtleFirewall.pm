@@ -18,7 +18,7 @@ use XML::Parser;
 
 # Turtle Firewall Version
 sub Version {
-	return '2.8';
+	return '2.9';
 }
 
 sub new {
