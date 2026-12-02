@@ -171,8 +171,8 @@ sub showRule {
 			"list_rules.cgi?idx=$i&down=1",
 			$i > 1,
 			$i < $nRules,
-			"images/up.gif",
-			"images/down.gif"
+			"../images/shared/move-up.svg",
+			"../images/shared/move-down.svg"
 		);
 		push(@cols, $mover);
 		print &ui_checked_columns_row(\@cols, \@tds, "d", $i);

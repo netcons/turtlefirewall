@@ -113,8 +113,8 @@ sub showNat {
 			"list_nat.cgi?table=nat&idx=$i&down=1",
 			$i > 1,
 			$i < $nNat,
-			"images/up.gif",
-			"images/down.gif"
+			"../images/shared/move-up.svg",
+			"../images/shared/move-down.svg"
 		);
 		push(@cols, $mover);
 		print &ui_checked_columns_row(\@cols, \@tds, "d", $i);
@@ -213,8 +213,8 @@ sub showMasquerade {
 			"list_nat.cgi?table=masquerade&idx=$i&down=1",
 			$i > 1,
 			$i < $nMasq,
-			"images/up.gif",
-			"images/down.gif"
+			"../images/shared/move-up.svg",
+			"../images/shared/move-down.svg"
 		);
 		push(@cols, $mover);
 		print &ui_checked_columns_row(\@cols, \@tds, "d", $i);
@@ -318,8 +318,8 @@ sub showRedirect {
 			"list_nat.cgi?table=redirect&idx=$i&down=1",
 			$i > 1,
 			$i < $nRedirect,
-			"images/up.gif",
-			"images/down.gif"
+			"../images/shared/move-up.svg",
+			"../images/shared/move-down.svg"
 		);
 		push(@cols, $mover);
 		print &ui_checked_columns_row(\@cols, \@tds, "d", $i);

@@ -138,8 +138,8 @@ sub showConnmarkPreroute {
 			"list_manglerules.cgi?table=connmarkpreroute&idx=$i&down=1",
 			$i > 1,
 			$i < $nConnmarkPreroutes,
-			"images/up.gif",
-			"images/down.gif"
+			"../images/shared/move-up.svg",
+			"../images/shared/move-down.svg"
 		);
 		push(@cols, $mover);
 		print &ui_checked_columns_row(\@cols, \@tds, "d", $i);
@@ -276,8 +276,8 @@ sub showConnmark {
 			"list_manglerules.cgi?table=connmark&idx=$i&down=1",
 			$i > 1,
 			$i < $nConnmarks,
-			"images/up.gif",
-			"images/down.gif"
+			"../images/shared/move-up.svg",
+			"../images/shared/move-down.svg"
 		);
 		push(@cols, $mover);
 		print &ui_checked_columns_row(\@cols, \@tds, "d", $i);

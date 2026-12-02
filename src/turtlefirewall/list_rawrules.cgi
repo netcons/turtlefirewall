@@ -96,8 +96,8 @@ sub showConntrackPreroute {
 			"list_rawrules.cgi?table=conntrackpreroute&idx=$i&down=1",
 			$i > 1,
 			$i < $nConntrackPreroutes,
-			"images/up.gif",
-			"images/down.gif"
+			"../images/shared/move-up.svg",
+			"../images/shared/move-down.svg"
 		);
 		push(@cols, $mover);
 		print &ui_checked_columns_row(\@cols, \@tds, "d", $i);
@@ -182,8 +182,8 @@ sub showConntrack {
 			"list_rawrules.cgi?table=conntrack&idx=$i&down=1",
 			$i > 1,
 			$i < $nConntracks,
-			"images/up.gif",
-			"images/down.gif"
+			"../images/shared/move-up.svg",
+			"../images/shared/move-down.svg"
 		);
 		push(@cols, $mover);
 		print &ui_checked_columns_row(\@cols, \@tds, "d", $i);
