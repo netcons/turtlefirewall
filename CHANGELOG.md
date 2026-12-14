@@ -2,6 +2,7 @@
 
 ## v.2.9 (dev)
 - Feature : Rework nDPI fingerprint implementation.
+- Bug : Standardize pagination function to use UI standard.
 
 ## v.2.8 (09-10-2026)
 - Bug : Fix rule save dpi category selection.

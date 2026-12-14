@@ -101,20 +101,9 @@ sub showLog {
 	my $urlparam = 'action='.$in{action}.'&in='.$in{in}.'&out='.$in{out}.'&mac='.$in{mac}.
 			'&src='.$in{src}.'&dst='.$in{dst}.'&proto='.$in{proto}.
 			'&spt='.$in{spt}.'&dpt='.$in{dpt};
-	my $pageindex = '';
-	if( $pag > 1 ) {
-		$pageindex .= "&nbsp;<a href=\"list_actionlog.cgi?pag=1&$urlparam\">&lt;&lt;</a>&nbsp;";
-		$pageindex .= "&nbsp;<a href=\"list_actionlog.cgi?pag=".($pag-1)."&$urlparam\">&lt;</a>&nbsp;";
-	}
-	$pageindex .= "&nbsp;(<b>$pag</b>)&nbsp;";
 	$lastpag = int(($count-1) / $pagelen) + 1;
-	if( $pag < $lastpag ) {
-		$pageindex .= "&nbsp;<a href=\"list_actionlog.cgi?pag=".($pag+1)."&$urlparam\">&gt;</a>&nbsp;";
-		$pageindex .= "&nbsp;<a href=\"list_actionlog.cgi?pag=$lastpag&$urlparam\">&gt;&gt;</a>&nbsp;";
-	}
 
 	print &ui_form_start("list_actionlog.cgi", "post");
-	print "<div style=text-align:center>$pageindex</div>\n";
 
 	my $opz;
 
@@ -189,10 +178,9 @@ sub showLog {
 	print &ui_columns_end();
 
 	print "<table width=100%><tr>";
-	print '<td style=text-align:right>'.&ui_submit( $text{'log_update'} ).'</td>';
+	print '<td>'.&ui_submit( $text{'log_update'} ).'</td>';
+	print '<td style=text-align:right>'.&ui_pager({ 'page' => $pag, 'pages' => $lastpag, 'href' => "list_actionlog.cgi?$urlparam&pag=" }).'</td>';
 	print "</tr></table>";
 
 	print &ui_form_end();
-
-	print "<div style=text-align:center>$pageindex</div>\n";
 }
