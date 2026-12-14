@@ -309,7 +309,7 @@ sub showLog {
 
 	print "<table width=100%><tr>";
 	print '<td>'.&ui_submit( $text{'log_update'} ).'</td>';
-	print '<td style=text-align:right>'.&ui_pager({ 'page' => $pag, 'pages' => $lastpag, 'href' => "list_actionlog.cgi?$urlparam&pag=" }).'</td>';
+	print '<td style=text-align:right>'.&ui_pager({ 'page' => $pag, 'pages' => $lastpag, 'href' => "list_flowlog.cgi?$urlparam&pag=" }).'</td>';
 	print "</tr></table>";
 
 	print &ui_form_end();
