@@ -1,7 +1,7 @@
 os_support=*-linux
-version=2.651
+version=2.680
 longdesc=Configure a Linux firewall in a simple and fast way.
 name=turtlefirewall
 desc=Turtle Firewall
 category=net
-depends=2.670
+depends=2.680
