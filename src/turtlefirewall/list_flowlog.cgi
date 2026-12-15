@@ -34,9 +34,9 @@ sub showLog {
 	#my %l3proto_list = ('*' => undef);
 	#my %l4proto_list = ('* '=> undef);
 	my %source_list = ('*' => undef);
-	#my %sport_list = ('*' => undef);
-	#my %destination_list = ('*' => undef);
-	#my %dport_list = ('*' => undef);
+	my %sport_list = ('*' => undef);
+	my %destination_list = ('*' => undef);
+	my %dport_list = ('*' => undef);
 	#my %ubytes_list = ('*' => undef);
 	#my %dbytes_list = ('*' => undef);
 	#my %upackets_list = ('*' => undef);
@@ -45,8 +45,8 @@ sub showLog {
 	#my %connmark_list = ('*' => undef);
 	#my %srcnat_list = ('*' => undef);
 	#my %dstnat_list = ('*' => undef);
-	#my %protocol_list = ('*' => undef);
-	#my %hostname_list = ('*' => undef);
+	my %protocol_list = ('*' => undef);
+	my %hostname_list = ('*' => undef);
 	#my %ja5c_list = ('*' => undef);
 	#my %tlsfp_list = ('*' => undef);
 	#my %risk_list = ('*' => undef);
@@ -104,9 +104,9 @@ sub showLog {
 			#if( $l3proto ne '' ) {$l3proto_list{$l3proto} = undef;}
 			#if( $l4proto ne '' ) {$l4proto_list{$l4proto} = undef;}
 			if( $source ne '' ) {$source_list{$source} = undef;}
-			#if( $sport ne '' ) {$sport_list{$sport} = undef;}
-			#if( $destination ne '' ) {$destination_list{$destination} = undef;}
-			#if( $dport ne '' ) {$dport_list{$dport} = undef;}
+			if( $sport ne '' ) {$sport_list{$sport} = undef;}
+			if( $destination ne '' ) {$destination_list{$destination} = undef;}
+			if( $dport ne '' ) {$dport_list{$dport} = undef;}
 			#if( $ubytes ne '' ) {$ubytes_list{$ubytes} = undef;}
 			#if( $dbytes ne '' ) {$dbytes_list{$dbytes} = undef;}
 			#if( $upackets ne '' ) {$upackets_list{$upackets} = undef;}
@@ -115,8 +115,8 @@ sub showLog {
 			#if( $connmark ne '' ) {$connmark_list{$connmark} = undef;}
 			#if( $srcnat ne '' ) {$srcnat_list{$srcnat} = undef;}
 			#if( $dstnat ne '' ) {$dstnat_list{$dstnat} = undef;}
-			#if( $protocol ne '') {$protocol_list{$protocol} = undef;}
-			#if( $hostname ne '') {$hostname_list{$hostname} = undef;}
+			if( $protocol ne '') {$protocol_list{$protocol} = undef;}
+			if( $hostname ne '') {$hostname_list{$hostname} = undef;}
 			#if( $ja5c ne '') {$ja5c_list{$ja5c} = undef;}
 			#if( $tlsfp ne '') {$tlsfp_list{$tlsfp} = undef;}
 			#if( $risk ne '') {$risk_list{$risk} = undef;}
@@ -154,12 +154,18 @@ sub showLog {
 	untie *LOG;
 
 	# Pages index
-	my $urlparam = 'stime='.$in{stime}.'&etime='.$in{etime}.'&l3proto='.$in{l3proto}.'&l4proto='.$in{l4proto}.
-			'&source='.$in{source}.'&sport='.$in{sport}.'&destination='.$in{destination}.'&dport='.$in{dport}.'&ubytes='.$in{ubytes}.'&dbytes='.$in{dbytes}.
-			'&upackets='.$in{upackets}.'&dpackets='.$in{dpackets}.'&ifindex='.$in{ifindex}.
-			'&connmark='.$in{connmark}.'&srcnat='.$in{srcnat}.'&dstnat='.$in{dstnat}.
-			'&protocol='.$in{protocol}.'&hostname='.$in{hostname}.'&ja5c='.$in{ja5c}.
-			'&tlsfp='.$in{tlsfp}.'&risk='.$in{risk};
+	#my $urlparam = 'stime='.$in{stime}.'&etime='.$in{etime}.'&l3proto='.$in{l3proto}.'&l4proto='.$in{l4proto}.
+	#		'&source='.$in{source}.'&sport='.$in{sport}.'&destination='.$in{destination}.'&dport='.$in{dport}.'&ubytes='.$in{ubytes}.'&dbytes='.$in{dbytes}.
+	#		'&upackets='.$in{upackets}.'&dpackets='.$in{dpackets}.'&ifindex='.$in{ifindex}.
+	#		'&connmark='.$in{connmark}.'&srcnat='.$in{srcnat}.'&dstnat='.$in{dstnat}.
+	#		'&protocol='.$in{protocol}.'&hostname='.$in{hostname}.'&ja5c='.$in{ja5c}.
+	#		'&tlsfp='.$in{tlsfp}.'&risk='.$in{risk};
+	my $urlparam =	'&source='.$in{source}.
+			'&sport='.$in{sport}.
+			'&destination='.$in{destination}.
+			'&dport='.$in{dport}.
+			'&protocol='.$in{protocol}.
+			'&hostname='.$in{hostname};
 	$lastpag = int(($count-1) / $pagelen) + 1;
 
 	print &ui_form_start("list_flowlog.cgi", "post");
@@ -180,10 +186,14 @@ sub showLog {
 	my $hl4proto = "<b>L4PROTO<br></b>";
 	push(@head, $hl4proto );
 
-	my $hprotocol = "<b>L7PROTO<br></b>";
+	my $hprotocol = "<b>L7PROTO<br><select name='protocol' size='1'>";
+	foreach $opz (sort keys %protocol_list) {$hprotocol .= "<option".($in{protocol} eq $opz ? ' SELECTED' : '').">$opz</option>";}
+	$hprotocol .= "</select></b>";
 	push(@head, $hprotocol );
 
-	my $hhostname = "<b>hostNAME<br></b>";
+	my $hhostname = "<b>hostNAME<br><select name='hostname' size='1'>";
+	foreach $opz (sort keys %hostname_list) {$hhostname .= "<option".($in{hostname} eq $opz ? ' SELECTED' : '').">$opz</option>";}
+	$hhostname .= "</select></b>";
 	push(@head, $hhostname );
 
 	my $hsource = "<b>srcADDR<br><select name='source' size='1'>";
@@ -191,13 +201,19 @@ sub showLog {
 	$hsource .= "</select></b>";
 	push(@head, $hsource );
 
-	my $hsport = "<b>srcPORT<br></b>";
+	my $hsport = "<b>srcPORT<br><select name='sport' size='1'>";
+	foreach $opz (sort keys %sport_list) {$hsport .= "<option".($in{sport} eq $opz ? ' SELECTED' : '').">$opz</option>";}
+	$hsport .= "</select></b>";
 	push(@head, $hsport );
 
-	my $hdestination = "<b>dstADDR<br></b>";
+	my $hdestination = "<b>dstADDR<br><select name='destination' size='1'>";
+	foreach $opz (sort keys %destination_list) {$hdestination .= "<option".($in{destination} eq $opz ? ' SELECTED' : '').">$opz</option>";}
+	$hdestination .= "</select></b>";
 	push(@head, $hdestination );
 
-	my $hdport = "<b>dstPORT<br></b>";
+	my $hdport = "<b>dstPORT<br><select name='dport' size='1'>";
+	foreach $opz (sort keys %dport_list) {$hdport .= "<option".($in{dport} eq $opz ? ' SELECTED' : '').">$opz</option>";}
+	$hdport .= "</select></b>";
 	push(@head, $hdport );
 
 	my $htbytes = "<b>totalBYTES<br></b>";
