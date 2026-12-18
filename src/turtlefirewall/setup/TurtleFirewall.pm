@@ -1766,7 +1766,7 @@ sub _clean {
 sub checkName {
 	my $this = shift;
 	my $name = shift;
-	return $name =~ /^[a-zA-Z0-9\_\-]*$/;
+	return $name =~ /^[a-zA-Z0-9\_\-\.]*$/;
 }
 
 # Return the status of firewall (1 = 0n, 0 = off)
