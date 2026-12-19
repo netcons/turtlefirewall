@@ -15,10 +15,9 @@ foreach my $l (qx{/usr/sbin/turtlefirewall --start 2>&1}) {
 	push @output, $fw->_clean($l);
 }
 
-&ui_print_header( undef, $text{'title'}, "" );
+&ui_print_header( "$icons{ICON}{IMAGE} v ".$fw->Version(), $text{'title'}, "" );
 
-print "<table border=0 width=100%>
-       <tr><td>";
+print "<table border=0 width=100%><tr><td>";
 print "<pre>\n";
 print @output;
 print "</pre>";

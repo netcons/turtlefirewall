@@ -2,6 +2,7 @@
 
 ## v.2.9 (dev)
 - Feature : Rework nDPI fingerprint implementation.
+- Feature : Rework show tables.
 - Bug : Standardize pagination function to use UI standard.
 - Bug : Allow item names to contain a dot.
 

@@ -11,8 +11,7 @@
 require './turtlefirewall-lib.pl';
 &ReadParse();
 
-&ui_print_header( "$icons{ICON}{IMAGE} v ".$fw->Version(), $text{'title'}, "", undef, 1, 1, 0,
-		&help_search_link("iptables", "man", "doc"));
+&ui_print_header( "$icons{ICON}{IMAGE} v ".$fw->Version(), $text{'title'}, "", undef, 1, 1 );
 
 my @olinks = ('list_items.cgi',
 	     'list_services.cgi',
@@ -106,7 +105,7 @@ print '</td>';
 print '</tr></table>';
 print &ui_hr();
 
-print &ui_form_start("index.cgi", "post");
+print &ui_form_start("list_tables.cgi", "post");
 print '<table width="100%"><tr>';
 print '<td>';
 print &ui_submit( $text{'index_showiptfilter'}, "showiptfilter");
@@ -120,70 +119,6 @@ print &ui_submit( $text{'index_flushconntrack'}, "flushconntrack");
 print '</td>';
 print '</tr></table>';
 print &ui_form_end();
-
-if( $in{showiptfilter} ne '' ) {
-	print "<br><table border=0 width=100%>
-		<tr><th>FILTER</th></tr>
-		<tr><td>";
-	print "<pre><small>";
-	print qx{iptables -L -n -v -x 2>&1};
-	#print qx{nft list table ip filter 2>&1};
-	print "</small></pre>";
-	print "</td></tr></table>";
-}
-
-if( $in{showiptnat} ne '' ) {
-	print "<br><table border=0 width=100%>
-		<tr><th>NAT</th></tr>
-		<tr><td>";
-	print "<pre><small>";
-	print qx{iptables -t nat -L -n -v -x 2>&1};
-	#print qx{nft list table ip nat 2>&1};
-	print "</small></pre>";
-	print "</td></tr></table>";
-}
-
-if( $in{showiptmangle} ne '' ) {
-	print "<br><table border=0 width=100%>
-		<tr><th>MANGLE</th></tr>
-		<tr><td>";
-	print "<pre><small>";
-	print qx{iptables -t mangle -L -n -v -x 2>&1};
-	#print qx{nft list table ip mangle 2>&1};
-	print "</small></pre>";
-	print "</td></tr></table>";
-}
-
-if( $in{showiptraw} ne '' ) {
-	print "<br><table border=0 width=100%>
-		<tr><th>RAW</th></tr>
-		<tr><td>";
-	print "<pre><small>";
-	print qx{iptables -t raw -L -n -v -x 2>&1};
-	#print qx{nft list table ip raw 2>&1};
-	print "</small></pre>";
-	print "</td></tr></table>";
-}
-
-if( $in{showconntrack} ne '' ) {
-	print "<br><table border=0 width=100%>
-		<tr><th>CONNTRACK</th></tr>
-		<tr><td>";
-	print "<pre><small>";
-	print qx{/usr/sbin/conntrack -L -o extended};
-	print "</small></pre>";
-	print "</td></tr></table>";
-}
-
-if( $in{flushconntrack} ne '' ) {
-	print "<br><table border=0 width=100%>
-		<tr><th>CONNTRACK</th></tr>
-		<tr><td>";
-	print "<pre><small>";
-	print qx{/usr/sbin/conntrack -F 2>&1};
-	print "</small></pre>";
-	print "</td></tr></table>";
-}
 
 print "<br>\n";
 
