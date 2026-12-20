@@ -1762,7 +1762,7 @@ sub _clean {
 	return $s;
 }
 
-# Check if a name is correct (use only [a-zA-Z0-9\_\-])
+# Check if a name is correct (use only [a-zA-Z0-9\_\-\.])
 sub checkName {
 	my $this = shift;
 	my $name = shift;
