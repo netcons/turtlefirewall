@@ -19,6 +19,7 @@
 	<ndpiprotocol name="amongus" category="gaming" dpi="1"> </ndpiprotocol>
 	<ndpiprotocol name="amqp" category="networking" dpi="1"> </ndpiprotocol>
 	<ndpiprotocol name="ansi_c1222" category="iot-scada" dpi="0"> </ndpiprotocol>
+	<ndpiprotocol name="anthropic" category="artificial-intelligence" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="anydesk" category="remote-access" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="apple" category="other" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="appleicloud" category="storage-backup" dpi="0"> </ndpiprotocol>
@@ -61,7 +62,7 @@
 	<ndpiprotocol name="cassandra" category="database" dpi="1"> </ndpiprotocol>
 	<ndpiprotocol name="ceph" category="storage-backup" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="capwap" category="networking" dpi="1"> </ndpiprotocol>
-	<ndpiprotocol name="characterai" category="other" dpi="0"> </ndpiprotocol>
+	<ndpiprotocol name="characterai" category="artificial-intelligence" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="checkmk" category="infrastructure" dpi="1"> </ndpiprotocol>
 	<ndpiprotocol name="cip" category="iot-scada" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="ciscoskinny" category="telephony" dpi="1"> </ndpiprotocol>
@@ -214,6 +215,7 @@
 	<ndpiprotocol name="iso9506-1-mms" category="iot-scada" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="iqiyi" category="video-audio" dpi="1"> </ndpiprotocol>
 	<ndpiprotocol name="jabber" category="instant-messaging" dpi="1"> </ndpiprotocol>
+	<ndpiprotocol name="janitorai" category="artificial-intelligence" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="jrmi" category="other" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="json" category="networking" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="json-rpc" category="networking" dpi="0"> </ndpiprotocol>
@@ -226,6 +228,7 @@
 	<ndpiprotocol name="kik" category="instant-messaging" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="kismet" category="networking" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="knxnet_ip" category="iot-scada" dpi="0"> </ndpiprotocol>
+	<ndpiprotocol name="l2tp" category="tunnelling" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="lagofast" category="tunnelling" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="lastfm" category="video-audio" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="ldap" category="authentication" dpi="1"> </ndpiprotocol>
@@ -318,6 +321,7 @@
 	<ndpiprotocol name="pop3" category="email" dpi="1"> </ndpiprotocol>
 	<ndpiprotocol name="pops" category="email" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="postgresql" category="database" dpi="1"> </ndpiprotocol>
+	<ndpiprotocol name="powershell" category="networking" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="pptp" category="tunnelling" dpi="1"> </ndpiprotocol>
 	<ndpiprotocol name="privateinternetaccess" category="tunnelling" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="profinet_io" category="iot-scada" dpi="0"> </ndpiprotocol>
@@ -401,6 +405,7 @@
 	<ndpiprotocol name="steamdatagramrelay" category="gaming" dpi="1"> </ndpiprotocol>
 	<ndpiprotocol name="stun" category="infrastructure" dpi="1"> </ndpiprotocol>
 	<ndpiprotocol name="stomp" category="gaming" dpi="0"> </ndpiprotocol>
+	<ndpiprotocol name="supercell" category="gaming" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="surfshark" category="tunnelling" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="syncthing" category="storage-backup" dpi="0"> </ndpiprotocol>
 	<ndpiprotocol name="syslog" category="infrastructure" dpi="1"> </ndpiprotocol>
