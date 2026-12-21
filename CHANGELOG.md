@@ -6,6 +6,7 @@
 - Feature : Revert nDPI support for Conntrack Events.
 - Bug : Standardize pagination function to use UI standard.
 - Bug : Allow item names to contain a dot.
+- Services : Add ESET Inspect tcp port 8093.
 
 ## v.2.8 (09-10-2026)
 - Bug : Fix rule save dpi category selection.

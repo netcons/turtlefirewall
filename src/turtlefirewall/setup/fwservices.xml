@@ -75,6 +75,8 @@
 	<service name="eset" description="ESET">
 		<filter direction="go" p="tcp" dport="2222"/>
 		<filter direction="back" p="tcp" sport="2222"/>
+		<filter direction="go" p="tcp" dport="8093"/>
+		<filter direction="back" p="tcp" sport="8093"/>
 		<filter direction="go" p="tcp" dport="8883"/>
 		<filter direction="back" p="tcp" sport="8883"/>
 		<filter direction="go" p="udp" dport="53535"/>
