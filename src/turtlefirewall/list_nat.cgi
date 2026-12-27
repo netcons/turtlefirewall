@@ -108,30 +108,14 @@ sub showNat {
 		push(@cols, "${nimage}${sb}${bb}${cb}$text{YES}${ce}${be}${se}" );
 		my $timage = $attr{'TOPORT'} eq '' ? '' : $icons{TOPORT}{IMAGE};
 		push(@cols, "${timage}${sb}${bb}$attr{'TOPORT'}${be}${se}" );
-		#my $mover = &ui_up_down_arrows(
-		#	"list_nat.cgi?table=nat&idx=$i&up=1",
-		#	"list_nat.cgi?table=nat&idx=$i&down=1",
-		#	$i > 1,
-		#	$i < $nNat,
-		#	"../images/shared/move-up.svg",
-		#	"../images/shared/move-down.svg"
-		#);
-		my $mover = "<table cellspacing=0 cellpadding=0><tr>";
-		if( $i < $nNat ) {
-			$mover .= "<td width=50%><a href='list_nat.cgi?table=nat&idx=$i&down=1'>
-				   <img src='../images/shared/move-down.svg' border='0' hspace='1' vspace='0' alt='v'></a>
-				   </td>";
-		} else {
-			$mover .= "<td width=50%>".&ui_gap(20, 16)."</td>";
-		}
-		if( $i > 1 ) {
-			$mover .= "<td width=50%><a href='list_nat.cgi?table=nat&idx=$i&up=1'>
-				   <img src='../images/shared/move-up.svg' border='0' hspace='1' vspace='0' alt='^'></a>
-				   </td>";
-		} else {
-			$mover .= "<td width=50%>".&ui_gap(20, 16)."</td>";
-		}
-		$mover .= "</tr></table>";
+		my $mover = &ui_up_down_arrows(
+			"list_nat.cgi?table=nat&idx=$i&up=1",
+			"list_nat.cgi?table=nat&idx=$i&down=1",
+			$i > 1,
+			$i < $nNat,
+			"../images/shared/move-up.svg",
+			"../images/shared/move-down.svg"
+		);
 		push(@cols, $mover);
 		print &ui_checked_columns_row(\@cols, \@tds, "d", $i);
 	}
@@ -224,30 +208,14 @@ sub showMasquerade {
 			my $aimage = $attr{'ACTIVE'} eq 'NO' ? $icons{MASQUERADE}{IMAGE} : $icons{MASQUERADE_A}{IMAGE};
 			push(@cols, "${aimage}${sb}${bb}${cb}$text{YES}${ce}${be}${se}" );
 		}
-		#my $mover = &ui_up_down_arrows(
-		#	"list_nat.cgi?table=masquerade&idx=$i&up=1",
-		#	"list_nat.cgi?table=masquerade&idx=$i&down=1",
-		#	$i > 1,
-		#	$i < $nMasq,
-		#	"../images/shared/move-up.svg",
-		#	"../images/shared/move-down.svg"
-		#);
-		my $mover = "<table cellspacing=0 cellpadding=0><tr>";
-		if( $i < $nMasq ) {
-			$mover .= "<td width=50%><a href='list_nat.cgi?table=masquerade&idx=$i&down=1'>
-				   <img src='../images/shared/move-down.svg' border='0' hspace='1' vspace='0' alt='v'></a>
-				   </td>";
-		} else {
-			$mover .= "<td width=50%>".&ui_gap(20, 16)."</td>";
-		}
-		if( $i > 1 ) {
-			$mover .= "<td width=50%><a href='list_nat.cgi?table=masquerade&idx=$i&up=1'>
-				   <img src='../images/shared/move-up.svg' border='0' hspace='1' vspace='0' alt='^'></a>
-				   </td>";
-		} else {
-			$mover .= "<td width=50%>".&ui_gap(20, 16)."</td>";
-		}
-		$mover .= "</tr></table>";
+		my $mover = &ui_up_down_arrows(
+			"list_nat.cgi?table=masquerade&idx=$i&up=1",
+			"list_nat.cgi?table=masquerade&idx=$i&down=1",
+			$i > 1,
+			$i < $nMasq,
+			"../images/shared/move-up.svg",
+			"../images/shared/move-down.svg"
+		);
 		push(@cols, $mover);
 		print &ui_checked_columns_row(\@cols, \@tds, "d", $i);
 	}
@@ -345,30 +313,14 @@ sub showRedirect {
 			my $timage = $attr{'TOPORT'} eq '' ? '' : $icons{TOPORT}{IMAGE};
 			push(@cols, "${timage}${sb}${bb}$attr{'TOPORT'}${be}${se}" );
 		}
-		#my $mover = &ui_up_down_arrows(
-		#	"list_nat.cgi?table=redirect&idx=$i&up=1",
-		#	"list_nat.cgi?table=redirect&idx=$i&down=1",
-		#	$i > 1,
-		#	$i < $nRedirect,
-		#	"../images/shared/move-up.svg",
-		#	"../images/shared/move-down.svg"
-		#);
-		my $mover = "<table cellspacing=0 cellpadding=0><tr>";
-		if( $i < $nRedirect ) {
-			$mover .= "<td width=50%><a href='list_nat.cgi?table=redirect&idx=$i&down=1'>
-				   <img src='../images/shared/move-down.svg' border='0' hspace='1' vspace='0' alt='v'></a>
-				   </td>";
-		} else {
-			$mover .= "<td width=50%>".&ui_gap(20, 16)."</td>";
-		}
-		if( $i > 1 ) {
-			$mover .= "<td width=50%><a href='list_nat.cgi?table=redirect&idx=$i&up=1'>
-				   <img src='../images/shared/move-up.svg' border='0' hspace='1' vspace='0' alt='^'></a>
-				   </td>";
-		} else {
-			$mover .= "<td width=50%>".&ui_gap(20, 16)."</td>";
-		}
-		$mover .= "</tr></table>";
+		my $mover = &ui_up_down_arrows(
+			"list_nat.cgi?table=redirect&idx=$i&up=1",
+			"list_nat.cgi?table=redirect&idx=$i&down=1",
+			$i > 1,
+			$i < $nRedirect,
+			"../images/shared/move-up.svg",
+			"../images/shared/move-down.svg"
+		);
 		push(@cols, $mover);
 		print &ui_checked_columns_row(\@cols, \@tds, "d", $i);
 	}

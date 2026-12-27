@@ -91,30 +91,14 @@ sub showConntrackPreroute {
 		my $ce = $se eq '' ? '</span>' : '';           		# ColourEnd
 		my $himage = $attr{'ACTIVE'} eq 'NO' ? $icons{HELPER}{IMAGE} : $icons{HELPER_A}{IMAGE};
 		push(@cols, "${himage}${sb}${bb}${cb}".($attr{'HELPER'} ne '' ? $attr{'HELPER'} : '&nbsp;')."${ce}${be}${se}" );
-		#my $mover = &ui_up_down_arrows(
-		#	"list_rawrules.cgi?table=conntrackpreroute&idx=$i&up=1",
-		#	"list_rawrules.cgi?table=conntrackpreroute&idx=$i&down=1",
-		#	$i > 1,
-		#	$i < $nConntrackPreroutes,
-		#	"../images/shared/move-up.svg",
-		#	"../images/shared/move-down.svg"
-		#);
-		my $mover = "<table cellspacing=0 cellpadding=0><tr>";
-		if( $i < $nConntrackPreroutes ) {
-			$mover .= "<td width=50%><a href='list_rawrules.cgi?table=conntrackpreroute&idx=$i&down=1'>
-				   <img src='../images/shared/move-down.svg' border='0' hspace='1' vspace='0' alt='v'></a>
-				   </td>";
-		} else {
-			$mover .= "<td width=50%>".&ui_gap(20, 16)."</td>";
-		}
-		if( $i > 1 ) {
-			$mover .= "<td width=50%><a href='list_rawrules.cgi?table=conntrackpreroute&idx=$i&up=1'>
-				   <img src='../images/shared/move-up.svg' border='0' hspace='1' vspace='0' alt='^'></a>
-				   </td>";
-		} else {
-			$mover .= "<td width=50%>".&ui_gap(20, 16)."</td>";
-		}
-		$mover .= "</tr></table>";
+		my $mover = &ui_up_down_arrows(
+			"list_rawrules.cgi?table=conntrackpreroute&idx=$i&up=1",
+			"list_rawrules.cgi?table=conntrackpreroute&idx=$i&down=1",
+			$i > 1,
+			$i < $nConntrackPreroutes,
+			"../images/shared/move-up.svg",
+			"../images/shared/move-down.svg"
+		);
 		push(@cols, $mover);
 		print &ui_checked_columns_row(\@cols, \@tds, "d", $i);
 	}
@@ -193,30 +177,14 @@ sub showConntrack {
 		my $ce = $se eq '' ? '</span>' : '';           		# ColourEnd
 		my $himage = $attr{'ACTIVE'} eq 'NO' ? $icons{HELPER}{IMAGE} : $icons{HELPER_A}{IMAGE};
 		push(@cols, "${himage}${sb}${bb}${cb}".($attr{'HELPER'} ne '' ? $attr{'HELPER'} : '&nbsp;')."${ce}${be}${se}" );
-		#my $mover = &ui_up_down_arrows(
-		#	"list_rawrules.cgi?table=conntrack&idx=$i&up=1",
-		#	"list_rawrules.cgi?table=conntrack&idx=$i&down=1",
-		#	$i > 1,
-		#	$i < $nConntracks,
-		#	"../images/shared/move-up.svg",
-		#	"../images/shared/move-down.svg"
-		#);
-		my $mover = "<table cellspacing=0 cellpadding=0><tr>";
-		if( $i < $nConntracks ) {
-			$mover .= "<td width=50%><a href='list_rawrules.cgi?table=conntrack&idx=$i&down=1'>
-				   <img src='../images/shared/move-down.svg' border='0' hspace='1' vspace='0' alt='v'></a>
-				   </td>";
-		} else {
-			$mover .= "<td width=50%>".&ui_gap(20, 16)."</td>";
-		}
-		if( $i > 1 ) {
-			$mover .= "<td width=50%><a href='list_rawrules.cgi?table=conntrack&idx=$i&up=1'>
-				   <img src='../images/shared/move-up.svg' border='0' hspace='1' vspace='0' alt='^'></a>
-				   </td>";
-		} else {
-			$mover .= "<td width=50%>".&ui_gap(20, 16)."</td>";
-		}
-		$mover .= "</tr></table>";
+		my $mover = &ui_up_down_arrows(
+			"list_rawrules.cgi?table=conntrack&idx=$i&up=1",
+			"list_rawrules.cgi?table=conntrack&idx=$i&down=1",
+			$i > 1,
+			$i < $nConntracks,
+			"../images/shared/move-up.svg",
+			"../images/shared/move-down.svg"
+		);
 		push(@cols, $mover);
 		print &ui_checked_columns_row(\@cols, \@tds, "d", $i);
 	}

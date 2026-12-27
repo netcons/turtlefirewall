@@ -12,6 +12,21 @@ require './turtlefirewall-lib.pl';
 
 &ui_print_header( "$icons{ICON}{IMAGE}$text{'index_icon_items'}", $text{'title'}, "" );
 
+my @links = ('list_services.cgi',
+             'list_ndpiprotocols.cgi',
+             'list_ndpirisks.cgi',
+             'list_countrycodes.cgi');
+my @titles = ($text{'index_icon_services'},
+              $text{'index_icon_ndpiprotocols'},
+              $text{'index_icon_ndpirisks'},
+              $text{'index_icon_countrycodes'});
+my @icons = ('images/services.png',
+             'images/ndpiprotocols.png',
+             'images/ndpirisks.png',
+             'images/countrycodes.png');
+&icons_table(\@links, \@titles, \@icons, 4);
+print &ui_hr();
+
 $form = 0;
 &showAddressList();
 

@@ -16,7 +16,7 @@ require './turtlefirewall-lib.pl';
 &showNdpiProtocols();
 print "<br><br>";
 
-&ui_print_footer('index.cgi',$text{'index'});
+&ui_print_footer('list_items.cgi',$text{'index_items'});
 
 #============================================================================
 
