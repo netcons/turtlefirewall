@@ -1,153 +1,153 @@
 # ChangeLog
 
 ## v.2.9 (dev)
-- Feature : Rework nDPI fingerprint implementation.
-- Feature : Rework show tables.
-- Feature : Revert nDPI support for Conntrack Events.
-- Feature : Rework list items.
-- Bug : Standardize pagination function to use UI standard.
-- Bug : Allow item names to contain a dot.
-- Services : Add ESET Inspect tcp port 8093.
+- Feature: Rework nDPI fingerprint implementation.
+- Feature: Rework show tables.
+- Feature: Revert nDPI support for Conntrack Events.
+- Feature: Rework list items.
+- Bug: Standardize pagination function to use UI standard.
+- Bug: Allow item names to contain a dot.
+- Services: Add ESET Inspect tcp port 8093.
 
 ## v.2.8 (09-10-2026)
-- Bug : Fix rule save dpi category selection.
-- Bug : Fix more variable declarations.
-- Bug : Fix formatting order.
-- Bug : Remove custom roundbytes function and use UI standard.
-- Bug : Standardize mover function to use UI standard.
-- Bug : Fix backup restore upload.
-- Bug : Reverse action and flow log, last entry first.
-- Bug : Limit log entry lookup size.
-- Feature : nDPI 6.1 support.
-- Feature : Add Risk Severity info.
-- Feature : Rework clamp_mss_to_pmtu option from global to per interface.
-- Feature : Add implicit filter action option.
-- Feature : Add service control button.
-- Feature : Rework nDPI clevel rule apply.
-- Feature : Extend nDPI support for Conntrack Events.
-- Theme : Rework item reference.
-- Services : Add udp port 4500 to ipsec service.
+- Bug: Fix rule save dpi category selection.
+- Bug: Fix more variable declarations.
+- Bug: Fix formatting order.
+- Bug: Remove custom roundbytes function and use UI standard.
+- Bug: Standardize mover function to use UI standard.
+- Bug: Fix backup restore upload.
+- Bug: Reverse action and flow log, last entry first.
+- Bug: Limit log entry lookup size.
+- Feature: nDPI 6.1 support.
+- Feature: Add Risk Severity info.
+- Feature: Rework clamp_mss_to_pmtu option from global to per interface.
+- Feature: Add implicit filter action option.
+- Feature: Add service control button.
+- Feature: Rework nDPI clevel rule apply.
+- Feature: Extend nDPI support for Conntrack Events.
+- Theme: Rework item reference.
+- Services: Add udp port 4500 to ipsec service.
 
 ## v.2.7 (11-12-2025)
-- OS : DEB package, remove EOL OS instructions.
-- Feature : nDPI 5.1 support.
-- Bug : Fix variable declarations.
-- Bug : Add invalid port service check.
-- Bug : Don't check group membership for * zone during apply of Masquerade and Redirect.
-- Bug : Improve expand_item.
-- Bug : Rework LoadServices.
-- Bug : Enable strict mode.
-- Bug : Add invalid use of MAC address check.
-- Bug : Add invalid nDPI service check.
-- Bug : Add invalid nDPI category check.
-- Services : Add Wireguard on port 51820 service.
-- Services : Add udp port 5514 to Unifi service.
-- Theme : Rework Webmin images.
+- OS: DEB package, remove EOL OS instructions.
+- Feature: nDPI 5.1 support.
+- Bug: Fix variable declarations.
+- Bug: Add invalid port service check.
+- Bug: Don't check group membership for * zone during apply of Masquerade and Redirect.
+- Bug: Improve expand_item.
+- Bug: Rework LoadServices.
+- Bug: Enable strict mode.
+- Bug: Add invalid use of MAC address check.
+- Bug: Add invalid nDPI service check.
+- Bug: Add invalid nDPI category check.
+- Services: Add Wireguard on port 51820 service.
+- Services: Add udp port 5514 to Unifi service.
+- Theme: Rework Webmin images.
 
 ## v.2.6 (30-04-2025)
-- Feature : nDPI 4.15 support.
-- Feature : Remove JA3 logging.
-- Feature : Remove JA3 Blacklist.
-- Feature : Remove TLS Version logging, already included in JA4.
-- Feature : Migrate Flow Statistics query backend to q-text-as-data
+- Feature: nDPI 4.15 support.
+- Feature: Remove JA3 logging.
+- Feature: Remove JA3 Blacklist.
+- Feature: Remove TLS Version logging, already included in JA4.
+- Feature: Migrate Flow Statistics query backend to q-text-as-data
   and allow multiple log selection.
-- Feature : Add static Blacklist include.
-- Bug : Fixed translation of HTML character entities.
-- Bug : Fixed Flow Statistics flow time reported incorrectly.
-- Bug : Removed default variable reference in log views.
-- Bug : Standardize library include and table syntax.
-- Bug : Fixed missing sort in item selection.
-- Bug : Fixed custom config file definition.
-- Bug : Fixed connection marking.
-- OS : Remove unused iptables_restore_emu.
-- OS : Remove depreciated dkms feature: CLEAN
-- Theme : Webmin 2.600 support.
-- Theme : Update lib to use UI standard.
+- Feature: Add static Blacklist include.
+- Bug: Fixed translation of HTML character entities.
+- Bug: Fixed Flow Statistics flow time reported incorrectly.
+- Bug: Removed default variable reference in log views.
+- Bug: Standardize library include and table syntax.
+- Bug: Fixed missing sort in item selection.
+- Bug: Fixed custom config file definition.
+- Bug: Fixed connection marking.
+- OS: Remove unused iptables_restore_emu.
+- OS: Remove depreciated dkms feature: CLEAN
+- Theme: Webmin 2.600 support.
+- Theme: Update lib to use UI standard.
 
 ## v.2.5 (01-01-2025)
-- Services : Make user defined services permanent.
-- Services : Removed depreciated kazaa and edonkey services.
-- Feature : nDPI 4.13 support.
-- Feature : Add clamp_mss_to_pmtu option.
-- Feature : Add nDPI ACCEPT support for Hostnames.
+- Services: Make user defined services permanent.
+- Services: Removed depreciated kazaa and edonkey services.
+- Feature: nDPI 4.13 support.
+- Feature: Add clamp_mss_to_pmtu option.
+- Feature: Add nDPI ACCEPT support for Hostnames.
 
 ## v.2.4 (22-08-2024)
-- OS : Old fw.xml format fixes in fixconfig.sh.
-- OS : Restore setup.cgi for WBM install.
-- OS : Support for Debian 12 syslog date format.
-- OS : Standardize shebang.
-- Bug : Fixed ApplyRule risk variable not initialised.
-- Bug : Fixed GeoIP include for Masquerade and Redirect.
-- Bug : Include reserved name check on item rename.
-- Bug : Fixed rule highlighting on move.
-- Bug : Fixed rule tcp/udp ALL ports display.
-- Services : Removed depreciated smtps TCP port 465 service.
-- Services : Added DNS over TLS TCP port 853 service.
-- Feature : nDPI 4.11 support.
-- Feature : Add ipset support.
-- Feature : Add prefix support for net items.
-- Feature : Add item reference lookup support.
-- Feature : Make rule order configurable.
+- OS: Old fw.xml format fixes in fixconfig.sh.
+- OS: Restore setup.cgi for WBM install.
+- OS: Support for Debian 12 syslog date format.
+- OS: Standardize shebang.
+- Bug: Fixed ApplyRule risk variable not initialised.
+- Bug: Fixed GeoIP include for Masquerade and Redirect.
+- Bug: Include reserved name check on item rename.
+- Bug: Fixed rule highlighting on move.
+- Bug: Fixed rule tcp/udp ALL ports display.
+- Services: Removed depreciated smtps TCP port 465 service.
+- Services: Added DNS over TLS TCP port 853 service.
+- Feature: nDPI 4.11 support.
+- Feature: Add ipset support.
+- Feature: Add prefix support for net items.
+- Feature: Add item reference lookup support.
+- Feature: Make rule order configurable.
 
 ## v.2.3 (18-02-2024)
-- Bug : Code cleanup.
-- Bug : Fixed --mac-source masquerade.
-- Bug : Removed depreciated HTML \<tt\>, \<strike\>, \<font\>, \<align\> and \<valign\> tags.
-- Bug : Limit Blacklist sizes.
-- Bug : Remove Domain Blacklist wildcard match.
-- Bug : Fixed zone name item verification.
-- Bug : Fixed Rate Limit apply when used in multiple rules.
-- Feature : Rework action log format.
-- Feature : Extend nDPI support.
-- Logging : Replaced JA3 server with JA4 client.
-- Theme : Rework group item selection.
-- Theme : Split Port and nDPI service column in rule views.
-- Theme : Update edit forms to use UI standard.
-- Theme : Standardize Webmin images.
+- Bug: Code cleanup.
+- Bug: Fixed --mac-source masquerade.
+- Bug: Removed depreciated HTML \<tt\>, \<strike\>, \<font\>, \<align\> and \<valign\> tags.
+- Bug: Limit Blacklist sizes.
+- Bug: Remove Domain Blacklist wildcard match.
+- Bug: Fixed zone name item verification.
+- Bug: Fixed Rate Limit apply when used in multiple rules.
+- Feature: Rework action log format.
+- Feature: Extend nDPI support.
+- Logging: Replaced JA3 server with JA4 client.
+- Theme: Rework group item selection.
+- Theme: Split Port and nDPI service column in rule views.
+- Theme: Update edit forms to use UI standard.
+- Theme: Standardize Webmin images.
 
 ## v.2.2 (03-06-2023)
-- Bug : Code cleanup.
-- Bug : Fixed rename and delete of multi select items used in rules.
-- Bug : Fixed port or port range verification in rules.
-- Bug : Fixed service display wrap in rules.
-- Feature : Added Flow Risk support.
-- Feature : Added Optional Domain, JA3 and SHA1 Blacklist support.
-- Feature : Added Rate Limit support.
-- Feature : Added "dport" Flow Statistics option.
-- Feature : Removed Blacklist Flow Reports. 
-- Feature : Improve Blacklist view.
+- Bug: Code cleanup.
+- Bug: Fixed rename and delete of multi select items used in rules.
+- Bug: Fixed port or port range verification in rules.
+- Bug: Fixed service display wrap in rules.
+- Feature: Added Flow Risk support.
+- Feature: Added Optional Domain, JA3 and SHA1 Blacklist support.
+- Feature: Added Rate Limit support.
+- Feature: Added "dport" Flow Statistics option.
+- Feature: Removed Blacklist Flow Reports. 
+- Feature: Improve Blacklist view.
 
 ## v.2.1 (09-10-2022)
-- OS : Kernel 6 compatibility.
-- Feature : Removed pptp, sip, h323 and tftp kernel module options.
-- Feature : Added Preroute Raw Rules. ( Conntrack Preroute : for use with CT helpers )
-- Feature : Added Raw Rules. ( Conntrack : for use with CT helpers )
-- Connection Tracking : Migrated helpers to CT target.
+- OS: Kernel 6 compatibility.
+- Feature: Removed pptp, sip, h323 and tftp kernel module options.
+- Feature: Added Preroute Raw Rules. ( Conntrack Preroute: for use with CT helpers )
+- Feature: Added Raw Rules. ( Conntrack: for use with CT helpers )
+- Connection Tracking: Migrated helpers to CT target.
 
 ## v.2.0 (23-04-2020)
-- OS : Systemd support, RPM package, Ensure running via cron.
-- Feature : Added Time, GeoIP and nDPI support.
-- Feature : Added Optional IP Blacklist.
-- Feature : Added NAT Map to Port.
-- Feature : Added HostName Set and IP Set items.
-- Feature : Added pptp, sip, h323 and tftp kernel module options.
-- Feature : Added Flow Statistics.
-- Feature : Moved Marking to Mangle Rules. ( Connmark : for use with tc )
-- Feature : Added Preroute Mangle Rules. ( Connmark Preroute : for use with iproute )
-- Logging : Added Logging per rule and Flowinfo logging for target ACCEPT.
-- Services : Removed www service. ( duplicate of http service ) 
-- Services : Added Google QUIC, Ubiquiti Unifi, Whatsapp, Zoom, Teams, etc.
-- Bug : Fixed MAC filtering. ( no ip required )
-- Bug : Fixed Mangle table flush on firewall stop.
-- Bug : Migrated ip_conntrack_max to nf_conntrack_max.
-- Bug : Limit zone name max characters.
-- Bug : Fixed zone deletion verification.
-- Connection Tracking : Replaced "-m state --state" with "-m conntrack --ctstate".
-- Connection Tracking : Enabled automatic helpers. ( Todo : migrate to CT target )
-- Connection Tracking : Enabled connection marking.
-- Connection Tracking : Flush conntrack table on firewall stop.
-- Connection Tracking : Added conntrack tools.
-- Theme : New Webmin support.
+- OS: Systemd support, RPM package, Ensure running via cron.
+- Feature: Added Time, GeoIP and nDPI support.
+- Feature: Added Optional IP Blacklist.
+- Feature: Added NAT Map to Port.
+- Feature: Added HostName Set and IP Set items.
+- Feature: Added pptp, sip, h323 and tftp kernel module options.
+- Feature: Added Flow Statistics.
+- Feature: Moved Marking to Mangle Rules. ( Connmark: for use with tc )
+- Feature: Added Preroute Mangle Rules. ( Connmark Preroute: for use with iproute )
+- Logging: Added Logging per rule and Flowinfo logging for target ACCEPT.
+- Services: Removed www service. ( duplicate of http service ) 
+- Services: Added Google QUIC, Ubiquiti Unifi, Whatsapp, Zoom, Teams, etc.
+- Bug: Fixed MAC filtering. ( no ip required )
+- Bug: Fixed Mangle table flush on firewall stop.
+- Bug: Migrated ip_conntrack_max to nf_conntrack_max.
+- Bug: Limit zone name max characters.
+- Bug: Fixed zone deletion verification.
+- Connection Tracking: Replaced "-m state --state" with "-m conntrack --ctstate".
+- Connection Tracking: Enabled automatic helpers. ( Todo: migrate to CT target )
+- Connection Tracking: Enabled connection marking.
+- Connection Tracking: Flush conntrack table on firewall stop.
+- Connection Tracking: Added conntrack tools.
+- Theme: New Webmin support.
 
 ## v.1.38 (20-05-2011)
 - Debian 6.0 compatibility (chocolateboy).
